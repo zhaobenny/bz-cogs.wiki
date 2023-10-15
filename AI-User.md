@@ -1,1 +1,1 @@
-wip
+[Quick Start](https://github.com/zhaobenny/bz-cogs/wiki/Quick-Start)
